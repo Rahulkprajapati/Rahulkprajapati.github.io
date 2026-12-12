@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+  <meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at 'sha256-YzoJWZRe9MQ52/D7gL4T4rCs3NcZ0Z6yGIu73pX1TD4='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://rahulprajapati.goatcounter.com https://api.rss2json.com https://formsubmit.co; form-action 'self'; base-uri 'none'; object-src 'none'" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/fonts/fonts.css" />
+  <link rel="alternate" type="application/rss+xml" title="Rahul Prajapati" href="https://rahul-prajapati.com/blog/feed.xml" />
+  <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#07090b" media="(prefers-color-scheme: dark)" />
+  <meta name="author" content="Rahul Prajapati" />
+  <meta
+    name="description"
+    content="Hands-on notes from building platforms on Google Cloud: Kubernetes, Terraform, GitOps and keeping it all running."
+  />
+  <meta
+    name="keywords"
+    content="Rahul Prajapati, Senior Platform Engineer, Platform Engineer, Site Reliability Engineer, SRE, DevOps Engineer, Cloud Engineer, GCP, Google Cloud, GKE, Kubernetes, Terraform, Infrastructure as Code, GitOps, Argo CD, AWS, Azure, Observability"
+  />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://rahul-prajapati.com/blog/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:site_name" content="Rahul Prajapati Portfolio" />
+  <meta property="og:title" content="Writing — Rahul Prajapati | Cloud, Kubernetes, Terraform" />
+  <meta
+    property="og:description"
+    content="Hands-on notes from building platforms on Google Cloud: Kubernetes, Terraform, GitOps and keeping it all running."
+  />
+  <meta property="og:url" content="https://rahul-prajapati.com/blog/" />
+  <meta property="og:image" content="https://rahul-prajapati.com/og-image.jpg" />
+  <meta property="og:image:alt" content="Rahul Prajapati, Senior Platform Engineer — GCP, Kubernetes, Terraform, SRE" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Writing — Rahul Prajapati | Cloud, Kubernetes, Terraform" />
+  <meta
+    name="twitter:description"
+    content="Hands-on notes from building platforms on Google Cloud: Kubernetes, Terraform, GitOps and keeping it all running."
+  />
+  <meta name="twitter:image" content="https://rahul-prajapati.com/og-image.jpg" />
+
+  <!-- Before first paint: apply the saved/system theme (else light flashes
+       before React sets .dark) and mark JS as on, which hides the static
+       crawler copy of the CV so it doesn't flash before the app mounts. -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) d.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+
+  
+
+  <!-- Private, cookie-free analytics (GoatCounter). Page views are counted by
+       src/lib/analytics.js on each route change, hence no_onload. -->
+  <script
+    data-goatcounter="https://rahulprajapati.goatcounter.com/count"
+    data-goatcounter-settings='{"no_onload": true}'
+    async
+    src="https://gc.zgo.at/count.v5.js"
+    integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"
+    crossorigin="anonymous"
+  ></script>
+
+  <title>Writing — Rahul Prajapati | Cloud, Kubernetes, Terraform</title>
+  <script type="module" crossorigin src="/assets/index-DEjbjpZI.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DiYe1o1c.css">
+</head>
+
+<body>
+  <div id="root">
+<main class="prerender">
+  <h1>Writing</h1>
+  <p>Hands-on notes from building platforms on Google Cloud: Kubernetes, Terraform, GitOps and keeping it all running.</p>
+  <ul><li><a href="/blog/agent-gateway-mcp-tool-auth-tracing/">Tool-level auth and tracing for MCP traffic with an agent gateway</a><br />An API gateway sees every MCP tool call as one POST /mcp. How an agent gateway adds per-agent identity, tool allowlists, rate limits and tracing.</li><li><a href="/blog/ai-agent-gcloud-kubectl-terraform-least-privilege/">Give an AI agent gcloud, kubectl and Terraform without the keys</a><br />Threat model for AI agents with gcloud, kubectl and Terraform: read-only identities, dry-run limits, approval gates and audit logs per tool call.</li><li><a href="/blog/cloud-nat-port-exhaustion-kong-gke/">Debug Cloud NAT port exhaustion behind a Kong gateway on GKE</a><br />Spot Cloud NAT port exhaustion behind Kong on GKE in logs and metrics, pick DPA or min ports, handle EIM, and size NAT before a traffic campaign.</li><li><a href="/blog/gke-workload-identity-replace-service-account-keys/">Replace service account JSON keys with Workload Identity on GKE</a><br />Move GKE workloads from JSON keys to Workload Identity: why ADC keeps using the key, the IAM binding people skip, and how to verify a token from the pod.</li></ul>
+  <p><a href="/">Rahul Prajapati, Senior Platform Engineer</a></p>
+</main></div>
+</body>
+
+</html>
